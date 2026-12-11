@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" width="1100" height="330" role="img" aria-labelledby="t d" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','NanumGothic',sans-serif">
+<title id="t">Pages 게시 원리</title><desc id="d">저장소 파일이 Pages를 거쳐 공개 웹 주소로 제공되는 구조</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+<rect width="1100" height="330" fill="#FFFFFF"/>
+<text x="550.0" y="40" font-size="24" fill="#1F4E79" font-weight="bold" text-anchor="middle">GitHub Pages는 이렇게 동작합니다</text>
+<text x="550.0" y="66" font-size="15" fill="#6B7280" font-weight="normal" text-anchor="middle">저장소의 파일을 그대로 웹 주소로 열어 주는 '정적(Static)' 호스팅</text>
+<rect x="40" y="110" width="260" height="130" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="170" y="148" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">GitHub 저장소</text>
+<text x="170" y="172" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">(Repository)</text>
+<text x="170" y="200" font-size="13" fill="#1F2937" font-weight="normal" text-anchor="middle">index.html · CSS · JS · 이미지</text>
+<line x1="305" y1="175" x2="395" y2="175" stroke="#6B7280" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="350" y="160" font-size="12" fill="#6B7280" font-weight="normal" text-anchor="middle">Pages 설정</text>
+<rect x="400" y="110" width="260" height="130" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="530" y="148" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">GitHub Pages</text>
+<text x="530" y="172" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">(Static 호스팅)</text>
+<text x="530" y="200" font-size="13" fill="#1F2937" font-weight="normal" text-anchor="middle">파일을 그대로 전달</text>
+<text x="530" y="220" font-size="13" fill="#1F2937" font-weight="normal" text-anchor="middle">서버 프로그램은 없음</text>
+<line x1="665" y1="175" x2="755" y2="175" stroke="#6B7280" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="710" y="160" font-size="12" fill="#6B7280" font-weight="normal" text-anchor="middle">웹 주소</text>
+<rect x="760" y="110" width="300" height="130" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="910" y="148" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">방문자 브라우저</text>
+<text x="910" y="172" font-size="12" fill="#1F4E79" font-weight="normal" text-anchor="middle">https://royalnco.github.io/저장소명/</text>
+<text x="910" y="200" font-size="13" fill="#B42318" font-weight="normal" text-anchor="middle">누구나 접속 가능(공개)</text>
+<text x="550.0" y="285" font-size="14" fill="#B42318" font-weight="normal" text-anchor="middle">저장소가 Private여도 게시된 사이트는 인터넷에 공개됩니다. 외부에 보이면 안 되는 내용은 올리지 마세요.</text>
+<text x="550.0" y="310" font-size="12" fill="#6B7280" font-weight="normal" text-anchor="middle">출처: GitHub Docs 'Creating a GitHub Pages site'</text>
+
+</svg>

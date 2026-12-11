@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-labelledby="t d" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','NanumGothic',sans-serif">
+<title id="t">용어 지도</title><desc id="d">저장소, 커밋, 푸시, 브랜치, PR, 머지의 뜻과 비유</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+<rect width="1100" height="520" fill="#FFFFFF"/>
+<text x="550.0" y="40" font-size="24" fill="#1F4E79" font-weight="bold" text-anchor="middle">GitHub 용어 지도</text>
+<text x="550.0" y="66" font-size="15" fill="#6B7280" font-weight="normal" text-anchor="middle">기술용어가 기본, 비유는 이해를 돕는 보조 설명입니다</text>
+<rect x="30" y="95" width="330" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="195.0" y="137" font-size="21" fill="#1F4E79" font-weight="bold" text-anchor="middle">저장소 (Repository)</text>
+<line x1="60" y1="153" x2="330" y2="153" stroke="#1F4E79" stroke-opacity="0.3"/><text x="195.0" y="193" font-size="15" fill="#1F2937" font-weight="normal" text-anchor="middle">프로젝트 파일과 변경 기록을</text>
+<text x="195.0" y="215" font-size="15" fill="#1F2937" font-weight="normal" text-anchor="middle">모아 두는 공간</text>
+<text x="195.0" y="255" font-size="14" fill="#6B7280" font-weight="normal" text-anchor="middle">비유: 프로젝트 서랍장</text>
+<rect x="390" y="95" width="330" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="555.0" y="137" font-size="21" fill="#1F4E79" font-weight="bold" text-anchor="middle">커밋 (Commit)</text>
+<line x1="420" y1="153" x2="690" y2="153" stroke="#1F4E79" stroke-opacity="0.3"/><text x="555.0" y="193" font-size="15" fill="#1F2937" font-weight="normal" text-anchor="middle">변경 내용을 기록으로 저장(스냅샷)</text>
+<text x="555.0" y="255" font-size="14" fill="#6B7280" font-weight="normal" text-anchor="middle">비유: 저장 시점에 찍는 사진</text>
+<rect x="750" y="95" width="330" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="915.0" y="137" font-size="21" fill="#1F4E79" font-weight="bold" text-anchor="middle">푸시 (Push)</text>
+<line x1="780" y1="153" x2="1050" y2="153" stroke="#1F4E79" stroke-opacity="0.3"/><text x="915.0" y="193" font-size="15" fill="#1F2937" font-weight="normal" text-anchor="middle">내 컴퓨터의 커밋을 GitHub에 업로드</text>
+<text x="915.0" y="255" font-size="14" fill="#6B7280" font-weight="normal" text-anchor="middle">비유: 서랍장에 넣어 공유</text>
+<rect x="30" y="315" width="330" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="195.0" y="357" font-size="21" fill="#1F4E79" font-weight="bold" text-anchor="middle">브랜치 (Branch)</text>
+<line x1="60" y1="373" x2="330" y2="373" stroke="#1F4E79" stroke-opacity="0.3"/><text x="195.0" y="413" font-size="15" fill="#1F2937" font-weight="normal" text-anchor="middle">main에 영향 없이 따로 작업하는 흐름</text>
+<text x="195.0" y="475" font-size="14" fill="#6B7280" font-weight="normal" text-anchor="middle">비유: 복사본으로 연습장 작업</text>
+<rect x="390" y="315" width="330" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="555.0" y="357" font-size="21" fill="#1F4E79" font-weight="bold" text-anchor="middle">PR (Pull Request)</text>
+<line x1="420" y1="373" x2="690" y2="373" stroke="#1F4E79" stroke-opacity="0.3"/><text x="555.0" y="413" font-size="15" fill="#1F2937" font-weight="normal" text-anchor="middle">내 변경을 main에 반영해 달라는</text>
+<text x="555.0" y="435" font-size="15" fill="#1F2937" font-weight="normal" text-anchor="middle">검토 요청</text>
+<text x="555.0" y="475" font-size="14" fill="#6B7280" font-weight="normal" text-anchor="middle">비유: 결재 올리기</text>
+<rect x="750" y="315" width="330" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<text x="915.0" y="357" font-size="21" fill="#1F4E79" font-weight="bold" text-anchor="middle">머지 (Merge)</text>
+<line x1="780" y1="373" x2="1050" y2="373" stroke="#1F4E79" stroke-opacity="0.3"/><text x="915.0" y="413" font-size="15" fill="#1F2937" font-weight="normal" text-anchor="middle">승인된 변경을 main에 합치는 것</text>
+<text x="915.0" y="475" font-size="14" fill="#6B7280" font-weight="normal" text-anchor="middle">비유: 결재 완료 후 원본 반영</text>
+
+</svg>

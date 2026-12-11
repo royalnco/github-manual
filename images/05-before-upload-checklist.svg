@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" width="1100" height="400" role="img" aria-labelledby="t d" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','NanumGothic',sans-serif">
+<title id="t">올리기 전 확인</title><desc id="d">조직 저장소, 공식 게시 수단, 비밀정보 제외 세 가지 확인 사항</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+<rect width="1100" height="400" fill="#FFFFFF"/>
+<text x="550.0" y="40" font-size="24" fill="#1F4E79" font-weight="bold" text-anchor="middle">올리기 전 3가지 확인</text>
+<text x="550.0" y="66" font-size="15" fill="#6B7280" font-weight="normal" text-anchor="middle">회사 기준과 보안, 이 세 가지만 지키면 됩니다</text>
+<rect x="30" y="95" width="340" height="270" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<circle cx="70" cy="135" r="18" fill="#1F4E79"/><text x="70" y="141" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
+<text x="100" y="133" font-size="15" fill="#6B7280" font-weight="bold" text-anchor="start">올릴 곳</text>
+<text x="200.0" y="185" font-size="19" fill="#1F4E79" font-weight="bold" text-anchor="middle">royalnco 조직 저장소</text>
+<text x="200.0" y="235" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">개인 GitHub·개인 계정에는</text>
+<text x="200.0" y="263" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">업무 자료를 올리지 않습니다</text>
+<text x="200.0" y="291" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">Owner가 royalnco인지 확인</text>
+<rect x="400" y="95" width="340" height="270" rx="12" fill="#E6F4EC" stroke="#1E7B4F" stroke-width="2"/>
+<circle cx="440" cy="135" r="18" fill="#1E7B4F"/><text x="440" y="141" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">2</text>
+<text x="470" y="133" font-size="15" fill="#6B7280" font-weight="bold" text-anchor="start">게시 방법</text>
+<text x="570.0" y="185" font-size="19" fill="#1E7B4F" font-weight="bold" text-anchor="middle">GitHub Pages 또는 Vercel</text>
+<text x="570.0" y="235" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">회사 공식 게시 수단입니다</text>
+<text x="570.0" y="263" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">Netlify 등은 사용하지 않습니다</text>
+<text x="570.0" y="291" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">서버 기능이 필요하면 Vercel</text>
+<rect x="770" y="95" width="340" height="270" rx="12" fill="#FDECEA" stroke="#B42318" stroke-width="2"/>
+<circle cx="810" cy="135" r="18" fill="#B42318"/><text x="810" y="141" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3</text>
+<text x="840" y="133" font-size="15" fill="#6B7280" font-weight="bold" text-anchor="start">보안</text>
+<text x="940.0" y="185" font-size="19" fill="#B42318" font-weight="bold" text-anchor="middle">비밀정보는 올리지 않기</text>
+<text x="940.0" y="235" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">.gitignore를 먼저 만들기</text>
+<text x="940.0" y="263" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">.env, 키, 비밀번호, 접속 문자열 제외</text>
+<text x="940.0" y="291" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">실수로 올렸다면 즉시 키 폐기</text>
+<text x="550.0" y="388" font-size="12" fill="#6B7280" font-weight="normal" text-anchor="middle">관련 문서: 02-사용자-매뉴얼(회사 계정 가입), 01-관리자-매뉴얼 8장(조직 저장소 생성)</text>
+
+</svg>
