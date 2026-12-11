@@ -6,7 +6,7 @@
 
 Claude로 만든 결과물을 웹에 게시하기까지는 아래 5단계입니다. 각 단계의 용어는 뒤에서 하나씩 설명합니다.
 
-![전체 흐름도: Claude로 개발, 저장소 생성, 업로드, Pages 게시, 접속 확인](https://raw.githubusercontent.com/royalnco/github-manual/main/images/01-overall-flow.svg)
+![전체 흐름도: Claude로 개발, 저장소 생성, 업로드, Pages 게시, 접속 확인](https://raw.githubusercontent.com/royalnco/github-manual/main/images/01-overall-flow.svg?v=2)
 
 ## 1. 기본 개념
 
@@ -31,7 +31,7 @@ Git은 프로젝트의 변경 내용을 기록하고 추적하는 버전 관리 
 
 아래 그림은 핵심 용어 6가지를 한 장으로 정리한 것입니다. 비유는 이해를 돕기 위한 보조 설명이며, 실제 업무에서는 기술용어를 그대로 사용합니다.
 
-![용어 지도: 저장소, 커밋, 푸시, 브랜치, PR, 머지](https://raw.githubusercontent.com/royalnco/github-manual/main/images/02-term-map.svg)
+![용어 지도: 저장소, 커밋, 푸시, 브랜치, PR, 머지](https://raw.githubusercontent.com/royalnco/github-manual/main/images/02-term-map.svg?v=2)
 
 ## 2. 레포지토리 생성
 
@@ -141,7 +141,7 @@ git pull origin 브랜치명
 
 아래 그림이 브랜치 작업의 전체 흐름입니다.
 
-![브랜치 생성부터 커밋, 푸시, PR, 머지까지의 흐름](https://raw.githubusercontent.com/royalnco/github-manual/main/images/03-branch-pr-flow.svg)
+![브랜치 생성부터 커밋, 푸시, PR, 머지까지의 흐름](https://raw.githubusercontent.com/royalnco/github-manual/main/images/03-branch-pr-flow.svg?v=2)
 
 ### 4-2. 새 브랜치 만들기
 
@@ -223,7 +223,7 @@ GitHub Pages는 레포지토리에 있는 정적 파일(HTML, CSS, JS 등)을 �
 
 아래 그림처럼 Pages는 저장소의 파일을 그대로 웹 주소로 열어 주는 방식입니다.
 
-![GitHub Pages 동작 원리](https://raw.githubusercontent.com/royalnco/github-manual/main/images/04-pages-how-it-works.svg)
+![GitHub Pages 동작 원리](https://raw.githubusercontent.com/royalnco/github-manual/main/images/04-pages-how-it-works.svg?v=2)
 
 > **참고**: Pages로 만들기 어려운 기능(회원 관리, 입력값 저장 등)은 [05. 부록 Pages 가능·불가능](05-부록-Pages-가능-불가능)을 참고하세요.
 
@@ -260,7 +260,7 @@ Pages가 어떤 파일을 웹사이트로 변환할지 지정하는 방식은 �
 
 저장소에 올리거나 웹에 게시하기 전에 아래 세 가지를 확인하세요.
 
-![올리기 전 확인: 조직 저장소, 공식 게시 수단, 비밀정보 제외](https://raw.githubusercontent.com/royalnco/github-manual/main/images/05-before-upload-checklist.svg)
+![올리기 전 확인: 조직 저장소, 공식 게시 수단, 비밀정보 제외](https://raw.githubusercontent.com/royalnco/github-manual/main/images/05-before-upload-checklist.svg?v=2)
 
 ## 참고 자료
 

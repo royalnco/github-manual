@@ -2,7 +2,7 @@
 
 GitHub Pages는 **서버(Backend, 요청을 받아 처리하는 컴퓨터 쪽 프로그램)가 없는** 정적(Static) 호스팅입니다. 저장소의 HTML·CSS·JS 파일을 그대로 보여 주기만 하므로, 만들려는 기능에 따라 Pages만으로는 어려울 수 있습니다. 게시 전에 아래 그림으로 먼저 확인하세요.
 
-![Pages로 가능한 것과 어려운 것](https://raw.githubusercontent.com/royalnco/github-manual/main/images/06-pages-limits.svg)
+![Pages로 가능한 것과 어려운 것](https://raw.githubusercontent.com/royalnco/github-manual/main/images/06-pages-limits.svg?v=2)
 
 ## 왜 어려운가요
 
