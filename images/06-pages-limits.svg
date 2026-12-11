@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 582" width="1100" height="582" role="img" aria-labelledby="t d" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','NanumGothic',sans-serif">
-<title id="t">Pages로 되는 것과 어려운 것</title><desc id="d">정적 콘텐츠는 가능하고 로그인, DB, 파일 수신, 메일, API 키 기능은 서버가 필요함</desc>
+<title id="t">Pages로 되는 것과 어려운 것</title><desc id="d">정적 콘텐츠는 가능하고 회원 관리, DB, 파일 수신, 메일, API 키 기능은 서버가 필요함</desc>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1 L9,5 L1,9 z" fill="#6B7280"/></marker></defs>
 <rect width="1100" height="582" fill="#FFFFFF"/>
 <text x="550.0" y="48" font-size="26" fill="#1F4E79" font-weight="bold" text-anchor="middle">올리기 전에 확인: Pages로 되는 것 / 어려운 것</text>
@@ -26,7 +26,7 @@
 <line x1="589" y1="171" x2="1036" y2="171" stroke="#B42318" stroke-opacity="0.3" stroke-width="2"/>
 <circle cx="611" cy="205" r="19" fill="#FFFFFF" stroke="#B42318" stroke-opacity="0.5"/>
 <g transform="translate(600.0,194.0) scale(0.9166666666666666)" fill="none" stroke="#B42318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></g>
-<text x="645" y="210" font-size="16" fill="#1F2937" font-weight="normal" text-anchor="start">로그인·회원 관리</text>
+<text x="645" y="210" font-size="16" fill="#1F2937" font-weight="normal" text-anchor="start">회원 관리</text>
 <circle cx="611" cy="257" r="19" fill="#FFFFFF" stroke="#B42318" stroke-opacity="0.5"/>
 <g transform="translate(600.0,246.0) scale(0.9166666666666666)" fill="none" stroke="#B42318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></g>
 <text x="645" y="262" font-size="16" fill="#1F2937" font-weight="normal" text-anchor="start">입력값 저장 (DB)</text>

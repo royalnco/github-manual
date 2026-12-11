@@ -225,7 +225,7 @@ GitHub Pages는 레포지토리에 있는 정적 파일(HTML, CSS, JS 등)을 �
 
 ![GitHub Pages 동작 원리](https://raw.githubusercontent.com/royalnco/github-manual/main/images/04-pages-how-it-works.svg)
 
-> **참고**: Pages로 만들기 어려운 기능(로그인, 입력값 저장 등)은 [05. 부록 Pages 가능·불가능](05-부록-Pages-가능-불가능)을 참고하세요.
+> **참고**: Pages로 만들기 어려운 기능(회원 관리, 입력값 저장 등)은 [05. 부록 Pages 가능·불가능](05-부록-Pages-가능-불가능)을 참고하세요.
 
 ### 6-2. 게시 소스 선택 방식
 
