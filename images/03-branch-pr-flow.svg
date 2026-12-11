@@ -1,22 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" width="1100" height="400" role="img" aria-labelledby="t d" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','NanumGothic',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" width="1100" height="470" role="img" aria-labelledby="t d" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','NanumGothic',sans-serif">
 <title id="t">브랜치와 PR 과정</title><desc id="d">브랜치 생성, 커밋, 푸시, PR 검토, 머지로 이어지는 협업 흐름</desc>
-<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
-<rect width="1100" height="400" fill="#FFFFFF"/>
-<text x="550.0" y="40" font-size="24" fill="#1F4E79" font-weight="bold" text-anchor="middle">브랜치 → 푸시 → PR → 머지</text>
-<text x="550.0" y="66" font-size="15" fill="#6B7280" font-weight="normal" text-anchor="middle">main은 그대로 두고, 안전하게 작업한 뒤 검토를 거쳐 합칩니다</text>
-<line x1="60" y1="140" x2="1040" y2="140" stroke="#1F4E79" stroke-width="5"/><text x="60" y="125" font-size="15" fill="#1F4E79" font-weight="bold" text-anchor="start">main (기본 브랜치)</text>
-<circle cx="120" cy="140" r="11" fill="#1F4E79"/><circle cx="260" cy="140" r="11" fill="#1F4E79"/><circle cx="900" cy="140" r="14" fill="#1E7B4F"/><text x="900" y="112" font-size="15" fill="#1E7B4F" font-weight="bold" text-anchor="middle">머지 (Merge)</text>
-<path d="M260,140 C300,140 300,260 350,260 L780,260 C830,260 840,140 900,140" fill="none" stroke="#B45309" stroke-width="5"/><text x="350" y="248" font-size="15" fill="#B45309" font-weight="bold" text-anchor="start">작업 브랜치 (Branch)</text>
-<circle cx="420" cy="260" r="10" fill="#B45309"/><text x="420" y="290" font-size="13" fill="#6B7280" font-weight="normal" text-anchor="middle">커밋 1 (Commit)</text>
-<circle cx="520" cy="260" r="10" fill="#B45309"/><text x="520" y="290" font-size="13" fill="#6B7280" font-weight="normal" text-anchor="middle">커밋 2</text>
-<circle cx="620" cy="260" r="10" fill="#B45309"/><text x="620" y="290" font-size="13" fill="#6B7280" font-weight="normal" text-anchor="middle">커밋 3</text>
-<rect x="690" y="240" width="90" height="40" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/><text x="735" y="265" font-size="13" fill="#B45309" font-weight="bold" text-anchor="middle">푸시 (Push)</text>
-<rect x="780" y="190" width="140" height="40" rx="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2"/><text x="850" y="215" font-size="13" fill="#1F4E79" font-weight="bold" text-anchor="middle">PR 생성·검토·승인</text>
-<text x="120" y="345" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">① 브랜치 만들기</text>
-<text x="335" y="345" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">② 수정하고 커밋</text>
-<text x="550" y="345" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">③ 푸시로 업로드</text>
-<text x="765" y="345" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">④ PR로 검토 요청</text>
-<text x="980" y="345" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">⑤ 승인 후 머지</text>
-<text x="550.0" y="380" font-size="14" fill="#6B7280" font-weight="normal" text-anchor="middle">※ PR(Pull Request)은 '합쳐 달라'는 제안이고, 합치는 실제 동작이 머지(Merge)입니다.</text>
-
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1 L9,5 L1,9 z" fill="#6B7280"/></marker></defs>
+<rect width="1100" height="470" fill="#FFFFFF"/>
+<text x="550.0" y="48" font-size="26" fill="#1F4E79" font-weight="bold" text-anchor="middle">브랜치 → 푸시 → PR → 머지</text>
+<text x="550.0" y="78" font-size="15" fill="#6B7280" font-weight="normal" text-anchor="middle">main은 그대로 두고, 안전하게 작업한 뒤 검토를 거쳐 합칩니다</text>
+<line x1="60" y1="150" x2="1040" y2="150" stroke="#1F4E79" stroke-width="6" stroke-linecap="round"/>
+<text x="60" y="124" font-size="15" fill="#1F4E79" font-weight="bold" text-anchor="start">main (기본 브랜치)</text>
+<circle cx="110" cy="150" r="10" fill="#1F4E79"/>
+<circle cx="230" cy="150" r="10" fill="#1F4E79"/>
+<path d="M230,150 C270,150 280,270 340,270 L760,270 C830,270 840,150 900,150" fill="none" stroke="#B45309" stroke-width="6" stroke-linecap="round"/>
+<text x="340" y="246" font-size="15" fill="#B45309" font-weight="bold" text-anchor="start">작업 브랜치 (Branch)</text>
+<circle cx="400" cy="270" r="10" fill="#B45309"/>
+<text x="400" y="302" font-size="13" fill="#6B7280" font-weight="normal" text-anchor="middle">커밋 (Commit)</text>
+<circle cx="520" cy="270" r="10" fill="#B45309"/>
+<text x="520" y="302" font-size="13" fill="#6B7280" font-weight="normal" text-anchor="middle">커밋</text>
+<circle cx="640" cy="270" r="10" fill="#B45309"/>
+<text x="640" y="302" font-size="13" fill="#6B7280" font-weight="normal" text-anchor="middle">커밋</text>
+<circle cx="920" cy="150" r="14" fill="#1E7B4F"/>
+<text x="920" y="122" font-size="15" fill="#1E7B4F" font-weight="bold" text-anchor="middle">머지 (Merge)</text>
+<rect x="745" y="310" width="150" height="36" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+<text x="820" y="333" font-size="14" fill="#B45309" font-weight="bold" text-anchor="middle">푸시 (Push)</text>
+<line x1="820" y1="308" x2="820" y2="286" stroke="#6B7280" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="795" y="175" width="190" height="34" rx="10" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1.5"/>
+<text x="890" y="197" font-size="14" fill="#1F4E79" font-weight="bold" text-anchor="middle">PR 생성·검토·승인</text>
+<rect x="40" y="360" width="184" height="58" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+<g transform="translate(57.0,376.0) scale(1.0833333333333333)" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 5-8 3-12 7"/></g>
+<text x="94" y="395" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="start">1. 브랜치 만들기</text>
+<rect x="249" y="360" width="184" height="58" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+<g transform="translate(266.0,376.0) scale(1.0833333333333333)" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l4 4v14H5zM8 3v6h8M8 21v-7h8v7"/></g>
+<text x="303" y="395" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="start">2. 수정하고 커밋</text>
+<rect x="458" y="360" width="184" height="58" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+<g transform="translate(475.0,376.0) scale(1.0833333333333333)" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></g>
+<text x="512" y="395" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="start">3. 푸시로 업로드</text>
+<rect x="667" y="360" width="184" height="58" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="1.5"/>
+<g transform="translate(684.0,376.0) scale(1.0833333333333333)" fill="none" stroke="#1F4E79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M6 7v10M18 17V9a2 2 0 0 0-2-2h-3M15 4l-2 3 2 3"/></g>
+<text x="721" y="395" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="start">4. PR로 검토 요청</text>
+<rect x="876" y="360" width="184" height="58" rx="12" fill="#E6F4EC" stroke="#1E7B4F" stroke-width="1.5"/>
+<g transform="translate(893.0,376.0) scale(1.0833333333333333)" fill="none" stroke="#1E7B4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="13" r="2"/><path d="M6 7v10M8 5c6 0 10 2 10 6"/></g>
+<text x="930" y="395" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="start">5. 승인 후 머지</text>
+<text x="550.0" y="450" font-size="14" fill="#6B7280" font-weight="normal" text-anchor="middle">PR(Pull Request)은 '합쳐 달라'는 제안이고, 합치는 실제 동작이 머지(Merge)입니다.</text>
 </svg>

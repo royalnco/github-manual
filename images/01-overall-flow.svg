@@ -1,43 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" width="1100" height="330" role="img" aria-labelledby="t d" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','NanumGothic',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 392" width="1100" height="392" role="img" aria-labelledby="t d" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','NanumGothic',sans-serif">
 <title id="t">전체 흐름도</title><desc id="d">Claude 개발, 저장소 생성, 업로드, Pages 게시, 접속 확인의 5단계 흐름</desc>
-<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
-<rect width="1100" height="330" fill="#FFFFFF"/>
-<text x="550.0" y="40" font-size="24" fill="#1F4E79" font-weight="bold" text-anchor="middle">Claude로 만든 결과물을 웹에 게시하는 전체 흐름</text>
-<text x="550.0" y="66" font-size="15" fill="#6B7280" font-weight="normal" text-anchor="middle">내 컴퓨터(또는 Claude) → GitHub 저장소 → 인터넷 주소</text>
-<rect x="30" y="100" width="180" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
-<circle cx="120.0" cy="130" r="17" fill="#1F4E79"/><text x="120.0" y="136" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
-<text x="120.0" y="178" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">Claude로 개발</text>
-<text x="120.0" y="202" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">(Develop)</text>
-<text x="120.0" y="236" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">Claude에게 만들 것을</text>
-<text x="120.0" y="256" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">말로 요청해 파일 생성</text>
-<line x1="214" y1="195.0" x2="246" y2="195.0" stroke="#6B7280" stroke-width="2.5" marker-end="url(#ar)"/>
-<rect x="250" y="100" width="180" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
-<circle cx="340.0" cy="130" r="17" fill="#1F4E79"/><text x="340.0" y="136" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">2</text>
-<text x="340.0" y="178" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">저장소 생성</text>
-<text x="340.0" y="202" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">(Repository)</text>
-<text x="340.0" y="236" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">royalnco 조직에</text>
-<text x="340.0" y="256" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">Private 저장소 만들기</text>
-<line x1="434" y1="195.0" x2="466" y2="195.0" stroke="#6B7280" stroke-width="2.5" marker-end="url(#ar)"/>
-<rect x="470" y="100" width="180" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
-<circle cx="560.0" cy="130" r="17" fill="#1F4E79"/><text x="560.0" y="136" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3</text>
-<text x="560.0" y="178" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">업로드</text>
-<text x="560.0" y="202" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">(Commit · Push)</text>
-<text x="560.0" y="236" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">변경을 기록(커밋)하고</text>
-<text x="560.0" y="256" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">GitHub로 올림(푸시)</text>
-<line x1="654" y1="195.0" x2="686" y2="195.0" stroke="#6B7280" stroke-width="2.5" marker-end="url(#ar)"/>
-<rect x="690" y="100" width="180" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
-<circle cx="780.0" cy="130" r="17" fill="#1F4E79"/><text x="780.0" y="136" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">4</text>
-<text x="780.0" y="178" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">Pages 게시</text>
-<text x="780.0" y="202" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">(GitHub Pages)</text>
-<text x="780.0" y="236" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">Settings &gt; Pages에서</text>
-<text x="780.0" y="256" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">게시 설정</text>
-<line x1="874" y1="195.0" x2="906" y2="195.0" stroke="#6B7280" stroke-width="2.5" marker-end="url(#ar)"/>
-<rect x="910" y="100" width="180" height="190" rx="12" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
-<circle cx="1000.0" cy="130" r="17" fill="#1F4E79"/><text x="1000.0" y="136" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">5</text>
-<text x="1000.0" y="178" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">접속 확인</text>
-<text x="1000.0" y="202" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">(Verify)</text>
-<text x="1000.0" y="236" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">주소로 접속해 확인</text>
-<text x="1000.0" y="256" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">(반영까지 최대 10분)</text>
-<text x="550.0" y="318" font-size="14" fill="#B42318" font-weight="normal" text-anchor="middle">※ 업로드 전에 .gitignore와 비밀정보(키·비밀번호) 포함 여부를 꼭 확인하세요.</text>
-
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1 L9,5 L1,9 z" fill="#6B7280"/></marker></defs>
+<rect width="1100" height="392" fill="#FFFFFF"/>
+<text x="550.0" y="48" font-size="26" fill="#1F4E79" font-weight="bold" text-anchor="middle">Claude로 만든 결과물을 웹에 게시하는 전체 흐름</text>
+<text x="550.0" y="78" font-size="15" fill="#6B7280" font-weight="normal" text-anchor="middle">내 컴퓨터(또는 Claude) → GitHub 저장소 → 인터넷 주소</text>
+<rect x="40" y="110" width="176" height="210" rx="14" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<circle cx="128.0" cy="158" r="26" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2"/>
+<g transform="translate(114.0,144.0) scale(1.1666666666666667)" fill="none" stroke="#1F4E79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></g>
+<text x="62" y="134" font-size="14" fill="#1F4E79" font-weight="bold" text-anchor="middle">1</text>
+<text x="128.0" y="218" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">Claude로 개발</text>
+<text x="128.0" y="242" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">Develop</text>
+<text x="128.0" y="276" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">만들 내용을 말로</text>
+<text x="128.0" y="298" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">요청해 파일 생성</text>
+<line x1="221" y1="215.0" x2="246" y2="215.0" stroke="#6B7280" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="251" y="110" width="176" height="210" rx="14" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<circle cx="339.0" cy="158" r="26" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2"/>
+<g transform="translate(325.0,144.0) scale(1.1666666666666667)" fill="none" stroke="#1F4E79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g>
+<text x="273" y="134" font-size="14" fill="#1F4E79" font-weight="bold" text-anchor="middle">2</text>
+<text x="339.0" y="218" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">저장소 생성</text>
+<text x="339.0" y="242" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">Repository</text>
+<text x="339.0" y="276" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">royalnco 조직에</text>
+<text x="339.0" y="298" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">Private으로 생성</text>
+<line x1="432" y1="215.0" x2="457" y2="215.0" stroke="#6B7280" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="462" y="110" width="176" height="210" rx="14" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<circle cx="550.0" cy="158" r="26" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2"/>
+<g transform="translate(536.0,144.0) scale(1.1666666666666667)" fill="none" stroke="#1F4E79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></g>
+<text x="484" y="134" font-size="14" fill="#1F4E79" font-weight="bold" text-anchor="middle">3</text>
+<text x="550.0" y="218" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">업로드</text>
+<text x="550.0" y="242" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">Commit · Push</text>
+<text x="550.0" y="276" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">변경을 기록(커밋)</text>
+<text x="550.0" y="298" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">후 올림(푸시)</text>
+<line x1="643" y1="215.0" x2="668" y2="215.0" stroke="#6B7280" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="673" y="110" width="176" height="210" rx="14" fill="#EAF2FA" stroke="#1F4E79" stroke-width="2"/>
+<circle cx="761.0" cy="158" r="26" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2"/>
+<g transform="translate(747.0,144.0) scale(1.1666666666666667)" fill="none" stroke="#1F4E79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></g>
+<text x="695" y="134" font-size="14" fill="#1F4E79" font-weight="bold" text-anchor="middle">4</text>
+<text x="761.0" y="218" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">Pages 게시</text>
+<text x="761.0" y="242" font-size="14" fill="#1F4E79" font-weight="normal" text-anchor="middle">GitHub Pages</text>
+<text x="761.0" y="276" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">Settings &gt; Pages</text>
+<text x="761.0" y="298" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">에서 게시 설정</text>
+<line x1="854" y1="215.0" x2="879" y2="215.0" stroke="#6B7280" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="884" y="110" width="176" height="210" rx="14" fill="#E6F4EC" stroke="#1E7B4F" stroke-width="2"/>
+<circle cx="972.0" cy="158" r="26" fill="#FFFFFF" stroke="#1E7B4F" stroke-width="2"/>
+<g transform="translate(958.0,144.0) scale(1.1666666666666667)" fill="none" stroke="#1E7B4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></g>
+<text x="906" y="134" font-size="14" fill="#1E7B4F" font-weight="bold" text-anchor="middle">5</text>
+<text x="972.0" y="218" font-size="19" fill="#1F2937" font-weight="bold" text-anchor="middle">접속 확인</text>
+<text x="972.0" y="242" font-size="14" fill="#1E7B4F" font-weight="normal" text-anchor="middle">Verify</text>
+<text x="972.0" y="276" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">주소로 접속해 확인</text>
+<text x="972.0" y="298" font-size="14" fill="#1F2937" font-weight="normal" text-anchor="middle">(최대 10분 소요)</text>
+<rect x="40" y="342" width="1020" height="40" rx="10" fill="#FDECEA" stroke="#B42318" stroke-width="1.5"/>
+<g transform="translate(63.0,351.0) scale(0.9166666666666666)" fill="none" stroke="#B42318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/></g>
+<text x="100" y="368" font-size="15" fill="#B42318" font-weight="bold" text-anchor="start">업로드 전에 .gitignore와 비밀정보(키·비밀번호) 포함 여부를 꼭 확인하세요.</text>
 </svg>
